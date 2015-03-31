@@ -13,11 +13,11 @@ Project Outline:
 
 
 Team:
-Badar Khan (Jedi Master)
-Haidar Khan (Dev Lead)
-Shuaib Peters (padwan Dev)
-Azer Khan (Padwan Dev)
-Taimur Khan (Padwan Dev)
++ Badar Khan (Jedi Master)
++ Haidar Khan (Dev Lead)
++ Shuaib Peters (padwan Dev)
++ Azer Khan (Padwan Dev)
++ Taimur Khan (Padwan Dev)
 
 May the source be with you.
 

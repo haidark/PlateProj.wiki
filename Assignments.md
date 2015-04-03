@@ -1,20 +1,30 @@
 Azer:
 
 Assignment 1
-+ Create Print for Plate Class
++ Print a single instance of the Plate class
+Due - 4/1/15
+
+Assignment 2
++ Write the contents of a single instance of the Plate class to a csv file called test.csv
+Due - 4/9/15
 
 ***
 
 Shuaib:
 
 Assignment 1
-+ XML Parser
++ Begin parsing an xml file and print out the # of wells
+Due - 4/1/15
+
+Assignment 2
++ Continue parsing the xml file and print out the text in the rawData tag of every well of the test.xml file.
+Due - 4/9/15
 
 ***
 
 Taimur:
 
 Assignment 1
-+ asdf
++ 
 
 ***

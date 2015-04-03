@@ -5,6 +5,7 @@ Assignment 1
 Due - 4/1/15
 
 Assignment 2
++ Fix the issue with the comma and the space at the end of your string.
 + Write the contents of a single instance of the Plate class to a csv file called test.csv
 Due - 4/9/15
 

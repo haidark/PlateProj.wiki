@@ -1,3 +1,5 @@
+Assignments:
+***
 Azer:
 
 Assignment 1
@@ -19,13 +21,7 @@ Due - 4/1/15
 
 Assignment 2
 + Continue parsing the xml file and print out the text in the rawData tag of every well of the test.xml file.
++ UPDATE: print out the text in the rawData tag of the 4th well only.
 Due - 4/9/15
-
-***
-
-Taimur:
-
-Assignment 1
-+ 
 
 ***

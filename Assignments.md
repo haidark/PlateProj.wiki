@@ -47,4 +47,5 @@
 + Write a function that takes as input the name of an xml file as a string. This function then parsers the XML file and prints out the number of wells in the XML file, and the contents of the rawData tag of every well in the XML file
 --- the XML file will have the same format as the realData.xml file already in the repository 
 **Due - 5/2/15**  
+
 ***

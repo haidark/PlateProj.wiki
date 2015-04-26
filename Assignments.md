@@ -21,7 +21,8 @@
 + Determine appropriate columns and row names for the .csv file
 + Print column headers and row headers to the csv file
 + open the csv file in excel and verify everything is being rendered properly  
-**Due - 5/2/15**   
+**Due - 5/2/15**  
+
 ***
 
 ## Shuaib:

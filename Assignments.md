@@ -17,6 +17,11 @@
 --- Make sure you follow closely the format we talked about when writing to the csv file. Each plate should have all of its data printed on its own line. Don't worry about order right now, we will take care of that later.  
 **Due - 4/18/15**  
 
+### Assignment 4  
++ Determine appropriate columns and row names for the .csv file
++ Print column headers and row headers to the csv file
++ open the csv file in excel and verify everything is being rendered properly  
+**Due - 5/2/15**   
 ***
 
 ## Shuaib:
@@ -37,4 +42,9 @@
 --- Write this function in the Parser.py file and call it a few times to test it on different well numbers (valid and invalid ones)  
 **Due - 4/18/15**  
 
+### Assignment 4  
++ Study the changes to the Parser.py file I made.
++ Write a function that takes as input the name of an xml file as a string. This function then parsers the XML file and prints out the number of wells in the XML file, and the contents of the rawData tag of every well in the XML file
+--- the XML file will have the same format as the realData.xml file already in the repository 
+**Due - 5/2/15**  
 ***

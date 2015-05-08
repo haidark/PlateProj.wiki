@@ -19,9 +19,14 @@
 
 ### Assignment 4  
 + Determine appropriate columns and row names for the .csv file
-+ Print column headers and row headers to the csv file
++ Print column headers to the csv file
 + open the csv file in excel and verify everything is being rendered properly  
 **Due - 5/2/15**  
+
+### Assignment 5
+- I have updated the Plate class to have an attribute called wellLabels, this is a list of strings that will be filled in after the XML file has been parsed. It initializes to a default value.  
++ Instead of the well labels we generated last week (remove that), print these wellLabels as the column header for each well data column.  
+**Due - 5/16/15**  
 
 ***
 
@@ -47,6 +52,12 @@
 + Study the changes to the Parser.py file I made.
 + Write a function that takes as input the name of an xml file as a string. This function then parsers the XML file and prints out the number of wells in the XML file, and the contents of the rawData tag of every well in the XML file
 --- the XML file will have the same format as the realData.xml file already in the repository  
-**Due - 5/2/15**  
+**Due - 5/2/15** 
+
+### Assignment 5  
++ Create an instance of the Plate class using some of the data in the realData.xml file.  
+**Due - 5/14/15**  
 
 ***
+
+Assignment 5 is the final solo assignment for each of you. We will then work together on finishing the Parser module and integrating the three modules.
